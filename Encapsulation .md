@@ -37,11 +37,7 @@ rect = Rectangle()
 
 ## Output
 
-
-```text
-Length: 10
-Breadth: 5
-```
+![Output](./outputs/encapsulation.png)
 
 ## Result
 

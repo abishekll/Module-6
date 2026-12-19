@@ -63,11 +63,7 @@ print(f"Area of Circle: {circle.calculate_area():.2f}")
 
 ## Output
 
-
-```text
-Area of Rectangle: 15
-Area of Circle: 50.27
-```
+![Output](./outputs/abstraction.png)
 
 ## Result
 

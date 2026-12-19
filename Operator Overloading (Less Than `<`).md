@@ -45,10 +45,7 @@ print(ob1 < ob2)
 
 ## Output
 
-
-```text
-ob1 is less than ob2
-```
+![Output](./outputs/operator_overloading.png)
 
 ## Result
 

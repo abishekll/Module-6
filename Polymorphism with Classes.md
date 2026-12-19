@@ -55,13 +55,7 @@ func(obj_mango)
 
 ## Output
 
-
-```text
-Vegetable
-Green
-Fruit
-Yellow
-```
+![Output](./outputs/polymorphism.png)
 
 ## Result
 

@@ -33,11 +33,7 @@ for obj in (obj_goldfish, obj_hammerhead):
 
 ## OUTPUT
 
-
-```text
-fish
-shark
-```
+![Output](./outputs/method_overriding.png)
 
 ## RESULT
 
